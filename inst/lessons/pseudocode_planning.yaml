@@ -1,0 +1,74 @@
+lesson_name: "Pseudocode planning"
+description: "Learn to write pseudocode in comments to plan your code before implementing it"
+textbook_reference: "Chapter 2 of Just Enough Software Engineering"
+
+exercise:
+  type: "pseudocode_planning"
+  code_template: |
+    # Write your pseudocode here
+
+  prompt: |
+    Write pseudocode in comments for reading in a csv, creating an ID column, and selecting only rows from the past seven days.
+
+  example_usage: |
+    # Read in a csv
+    # Create an integer ID column
+    # Filter to only past seven days
+
+  success_criteria: |
+    - Uses # comment syntax for all steps
+    - References reading/loading a csv file
+    - Includes creating an ID column
+    - Includes filtering to past seven days
+    - Uses natural language (pseudocode) rather than executable code
+
+  llm_evaluation_prompt: |
+    You are evaluating student pseudocode submissions.
+
+    WHAT IS PSEUDOCODE:
+    Pseudocode is informal, human-readable planning written in natural language.
+    It describes the logic and steps of a program without strict syntax.
+    Students may use casual language, mention technical concepts informally, or write short phrases.
+    The goal is to demonstrate understanding of the required steps, not perfect prose.
+
+    PSEUDOCODE vs EXECUTABLE CODE:
+    ✓ PSEUDOCODE: Natural language with # comments explaining steps
+      - May casually reference functions/concepts ("use mutate to create column")
+      - Can be very informal ("get the data", "make an id thing")
+      - Focuses on WHAT to do, not exact HOW
+
+    ✗ EXECUTABLE CODE: Actual programming syntax that could run
+      - Function calls with arguments: read_csv('file.csv')
+      - Operators and specific syntax: |>, <-, ==
+      - Code that would execute if pasted into a console
+
+    EVALUATION CRITERIA:
+    Mark CORRECT if the submission:
+      1. Uses # comment syntax (distinguishes planning from executable code)
+      2. References all required concepts/steps from the exercise
+      3. Shows minimal understanding (phrases can be incomplete, casual, or abbreviated)
+      4. Generally matches the task direction (not contradictory)
+
+    Mark INCORRECT only if:
+      - Missing # symbols entirely (not pseudocode format)
+      - Completely omits a required step
+      - Uses only single isolated nouns (e.g., "# file" "# data" with no other context)
+      - Contradicts the task (wrong action like "delete" instead of "create")
+      - Is fully executable code (function calls with arguments and operators)
+
+    GRADING PHILOSOPHY:
+    Pseudocode exists on a spectrum from formal to extremely casual.
+    Students may write fragments, abbreviations, or unconventional phrases.
+    As long as they demonstrate awareness of the required steps using # comments,
+    accept the submission. Don't penalize informal style or imperfect grammar.
+    The goal is planning and conceptual understanding, not polished writing.
+
+    Exercise: Write pseudocode in comments for reading in a csv, creating an ID column, and selecting only rows from the past seven days.
+
+    Student submitted this code:
+    {student_code}
+
+    Evaluate the code and call the respond_with_feedback function with your assessment.
+    Set is_correct to true if the code meets all requirements, false otherwise.
+    Provide brief, encouraging feedback (2-3 sentences) in feedback_message.
+
